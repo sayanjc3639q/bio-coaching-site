@@ -18,3 +18,21 @@ const COACHING_BATCHES = [
     fee: "Rs. 3,200 / month"
   }
 ];
+
+const YOUTUBE_LECTURES = [
+  {
+    title: "Cell Cycle & Cell Division (One Shot)",
+    chapter: "Botany - Class 11",
+    embedUrl: "https://www.youtube.com/embed/URUJD5NEXC8"
+  },
+  {
+    title: "Human Breathing & Gas Exchange",
+    chapter: "Zoology - Class 11",
+    embedUrl: "https://www.youtube.com/embed/B5pV2Q1m8N0"
+  },
+  {
+    title: "Molecular Basis of Inheritance",
+    chapter: "Genetics - Class 12",
+    embedUrl: "https://www.youtube.com/embed/8kK2zwjRV0M"
+  }
+];
