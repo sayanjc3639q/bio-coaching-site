@@ -1,0 +1,20 @@
+const COACHING_BATCHES = [
+  {
+    name: "Class 11 NEET Foundation",
+    schedule: "Mon, Wed, Fri (4:30 PM - 6:30 PM)",
+    mode: "Offline + Recorded Backup",
+    fee: "Rs. 2,500 / month"
+  },
+  {
+    name: "Class 12 Target NEET",
+    schedule: "Tue, Thu, Sat (5:00 PM - 7:00 PM)",
+    mode: "Offline + Weekly OMR Tests",
+    fee: "Rs. 2,800 / month"
+  },
+  {
+    name: "Dropper Crash Batch",
+    schedule: "Daily Morning (9:00 AM - 11:30 AM)",
+    mode: "Intensive NCERT + PYQ Drills",
+    fee: "Rs. 3,200 / month"
+  }
+];
