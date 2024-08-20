@@ -36,3 +36,18 @@ const YOUTUBE_LECTURES = [
     embedUrl: "https://www.youtube.com/embed/8kK2zwjRV0M"
   }
 ];
+
+const TESTIMONIALS = [
+  {
+    student: "Riya Chatterjee (NEET 665/720)",
+    quote: "The NCERT line-by-line diagrams made Botany super easy to revise before the exam."
+  },
+  {
+    student: "Arjun Das (NEET 648/720)",
+    quote: "Weekly OMR tests and doubt sessions boosted my Biology score from 280 to 350."
+  },
+  {
+    student: "Sneha Roy (Class 12)",
+    quote: "Recorded lecture backups helped me catch up whenever school exams overlapped."
+  }
+];
