@@ -12,3 +12,13 @@ COACHING_BATCHES.forEach(function (b) {
     "<p><strong>Fee:</strong> " + b.fee + "</p>";
   batchesGrid.appendChild(card);
 });
+
+YOUTUBE_LECTURES.forEach(function (v) {
+  const card = document.createElement("div");
+  card.className = "video-card";
+  card.innerHTML =
+    '<iframe src="' + v.embedUrl + '" allowfullscreen loading="lazy"></iframe>' +
+    "<h3>" + v.title + "</h3>" +
+    "<p>" + v.chapter + "</p>";
+  videosGrid.appendChild(card);
+});
