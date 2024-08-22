@@ -31,3 +31,19 @@ TESTIMONIALS.forEach(function (t) {
     '<p style="margin-top:8px;font-weight:600;color:#15803d;">- ' + t.student + "</p>";
   testimonialsGrid.appendChild(card);
 });
+
+const whatsappBtn = document.getElementById("whatsappBtn");
+const WHATSAPP_NUMBER = "919830011223";
+
+function openWhatsAppInquiry() {
+  const name = document.getElementById("studentName").value.trim() || "Student";
+  const batch = document.getElementById("batchSelect").value;
+  const msg = document.getElementById("studentMsg").value.trim();
+  const text =
+    "Hello Ma'am, I am " + name + ". I want to inquire about " + batch +
+    (msg ? ". Note: " + msg : ".");
+  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+  window.open(url, "_blank");
+}
+
+whatsappBtn.addEventListener("click", openWhatsAppInquiry);
