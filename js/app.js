@@ -47,3 +47,23 @@ function openWhatsAppInquiry() {
 }
 
 whatsappBtn.addEventListener("click", openWhatsAppInquiry);
+
+const inquiryForm = document.getElementById("inquiryForm");
+const formStatus = document.getElementById("formStatus");
+
+inquiryForm.addEventListener("submit", function (e) {
+  e.preventDefault();
+  const formData = new FormData(inquiryForm);
+  fetch("/", {
+    method: "POST",
+    headers: { "Content-Type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams(formData).toString()
+  })
+    .then(function () {
+      formStatus.innerText = "Thank you! Your inquiry has been submitted.";
+      inquiryForm.reset();
+    })
+    .catch(function () {
+      formStatus.innerText = "Could not submit form locally — use Chat on WhatsApp!";
+    });
+});
