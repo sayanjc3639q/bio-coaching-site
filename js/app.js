@@ -22,3 +22,12 @@ YOUTUBE_LECTURES.forEach(function (v) {
     "<p>" + v.chapter + "</p>";
   videosGrid.appendChild(card);
 });
+
+TESTIMONIALS.forEach(function (t) {
+  const card = document.createElement("div");
+  card.className = "info-card";
+  card.innerHTML =
+    '<p>"' + t.quote + '"</p>' +
+    '<p style="margin-top:8px;font-weight:600;color:#15803d;">- ' + t.student + "</p>";
+  testimonialsGrid.appendChild(card);
+});
