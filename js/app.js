@@ -9,7 +9,8 @@ COACHING_BATCHES.forEach(function (b) {
     "<h3>" + b.name + "</h3>" +
     "<p><strong>Schedule:</strong> " + b.schedule + "</p>" +
     "<p><strong>Mode:</strong> " + b.mode + "</p>" +
-    "<p><strong>Fee:</strong> " + b.fee + "</p>";
+    "<p><strong>Fee:</strong> " + b.fee + "</p>" +
+    '<button class="btn outline" style="margin-top:8px;" onclick="selectBatch(\x27' + b.name + '\x27)">Inquire</button>';
   batchesGrid.appendChild(card);
 });
 
@@ -67,3 +68,8 @@ inquiryForm.addEventListener("submit", function (e) {
       formStatus.innerText = "Could not submit form locally — use Chat on WhatsApp!";
     });
 });
+
+function selectBatch(batchName) {
+  document.getElementById("batchSelect").value = batchName;
+  document.getElementById("inquiry").scrollIntoView({ behavior: "smooth" });
+}
