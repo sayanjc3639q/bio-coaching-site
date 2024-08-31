@@ -1,101 +1,112 @@
 :root {
-  --bg: #f6faf8;
+  --bg: #fff5f7;
   --surface: #ffffff;
-  --text: #1e293b;
-  --muted: #64748b;
-  --primary: #15803d;
-  --primary-dark: #166534;
-  --border: #dce7df;
+  --text: #1f2937;
+  --muted: #4b5563;
+  --primary: #e11d48;
+  --primary-dark: #be123c;
+  --border: #fecdd3;
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 html {
   scroll-behavior: smooth;
+  font-size: 18px;
 }
 
 body {
   background-color: var(--bg);
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
+/* Oldschool solid navbar */
 .navbar {
-  background-color: var(--surface);
-  border-bottom: 1px solid var(--border);
-  padding: 14px 28px;
+  background-color: var(--primary-dark);
+  color: #ffffff;
+  border-bottom: 4px solid #881337;
+  padding: 16px 32px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: sticky;
-  top: 0;
-  z-index: 40;
+  flex-wrap: wrap;
+  gap: 14px;
 }
 
 .brand {
-  font-size: 20px;
+  font-size: 28px;
   font-weight: 700;
-  color: var(--primary);
+  color: #ffffff;
+  letter-spacing: 0.5px;
 }
 
 .nav-links {
   display: flex;
-  gap: 18px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .nav-links a {
   text-decoration: none;
-  color: var(--text);
-  font-size: 14px;
-  font-weight: 500;
+  color: #ffffff;
+  background-color: var(--primary);
+  border: 2px solid #fda4af;
+  padding: 8px 16px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 4px;
 }
 
 .nav-links a:hover {
-  color: var(--primary);
+  background-color: #ffffff;
+  color: var(--primary-dark);
 }
 
 .hero {
-  max-width: 960px;
-  margin: 36px auto 20px;
-  padding: 40px 28px;
-  background: linear-gradient(135deg, #ecfdf5, #ffffff);
-  border: 1px solid var(--border);
+  max-width: 1140px;
+  margin: 36px auto 24px;
+  padding: 54px 36px;
+  background: linear-gradient(135deg, #ffe4e6, #ffffff);
+  border: 2px solid var(--border);
   border-radius: 14px;
   text-align: center;
 }
 
 .hero h1 {
-  font-size: 32px;
-  margin-bottom: 12px;
+  font-size: 42px;
+  margin-bottom: 16px;
+  color: #881337;
 }
 
 .hero p {
-  max-width: 660px;
-  margin: 0 auto 22px;
+  max-width: 740px;
+  margin: 0 auto 26px;
   color: var(--muted);
+  font-size: 20px;
 }
 
 .hero-actions {
   display: flex;
   justify-content: center;
-  gap: 12px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
 .btn {
   display: inline-block;
-  padding: 10px 20px;
-  border-radius: 8px;
-  font-size: 14px;
-  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 700;
   text-decoration: none;
   cursor: pointer;
-  border: 1px solid transparent;
+  border: 2px solid transparent;
 }
 
 .btn.primary {
@@ -109,8 +120,12 @@ body {
 
 .btn.outline {
   border-color: var(--primary);
-  color: var(--primary);
-  background: transparent;
+  color: var(--primary-dark);
+  background: #ffffff;
+}
+
+.btn.outline:hover {
+  background-color: #ffe4e6;
 }
 
 .btn.whatsapp {
@@ -119,53 +134,56 @@ body {
 }
 
 .section {
-  max-width: 960px;
-  margin: 36px auto;
-  padding: 0 20px;
+  max-width: 1140px;
+  margin: 44px auto;
+  padding: 0 24px;
 }
 
 .section h2 {
-  font-size: 24px;
-  margin-bottom: 18px;
+  font-size: 32px;
+  margin-bottom: 22px;
+  color: #881337;
+  border-bottom: 3px solid var(--border);
+  padding-bottom: 8px;
 }
 
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 22px;
 }
 
 .info-card {
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: 12px;
-  padding: 20px;
+  padding: 26px;
 }
 
 .info-card h3 {
-  font-size: 18px;
-  margin-bottom: 8px;
+  font-size: 22px;
+  margin-bottom: 10px;
   color: var(--primary-dark);
 }
 
 .info-card p {
-  font-size: 14px;
+  font-size: 17px;
   color: var(--muted);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 22px;
 }
 
 .video-card {
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: 12px;
   overflow: hidden;
-  padding-bottom: 14px;
+  padding-bottom: 18px;
 }
 
 .video-card iframe {
@@ -175,68 +193,69 @@ body {
 }
 
 .video-card h3 {
-  font-size: 16px;
-  padding: 10px 14px 4px;
+  font-size: 20px;
+  padding: 12px 16px 6px;
 }
 
 .video-card p {
-  font-size: 13px;
+  font-size: 16px;
   color: var(--muted);
-  padding: 0 14px;
+  padding: 0 16px;
 }
 
 .inquiry-form {
   background-color: var(--surface);
-  border: 1px solid var(--border);
+  border: 2px solid var(--border);
   border-radius: 12px;
-  padding: 24px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 16px;
 }
 
 .inquiry-form input,
 .inquiry-form select,
 .inquiry-form textarea {
-  padding: 10px 12px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-size: 14px;
+  padding: 13px 16px;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  font-size: 17px;
 }
 
 .form-actions {
   display: flex;
-  gap: 10px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
 .form-status {
-  font-size: 13px;
-  color: var(--primary);
-  font-weight: 600;
+  font-size: 16px;
+  color: var(--primary-dark);
+  font-weight: 700;
 }
 
 .footer {
   text-align: center;
-  padding: 24px;
-  color: var(--muted);
-  font-size: 13px;
-  border-top: 1px solid var(--border);
-  margin-top: 40px;
+  padding: 28px;
+  color: #ffffff;
+  background-color: var(--primary-dark);
+  font-size: 16px;
+  border-top: 4px solid #881337;
+  margin-top: 48px;
 }
 
 .fab-whatsapp {
   position: fixed;
-  right: 20px;
-  bottom: 20px;
+  right: 22px;
+  bottom: 22px;
   background-color: #25d366;
   color: #fff;
-  padding: 10px 16px;
+  padding: 12px 20px;
   border-radius: 999px;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
   z-index: 60;
 }
 
@@ -246,6 +265,6 @@ body {
     align-items: flex-start;
   }
   .hero h1 {
-    font-size: 24px;
+    font-size: 30px;
   }
 }

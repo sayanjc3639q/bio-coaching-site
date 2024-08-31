@@ -29,7 +29,7 @@ TESTIMONIALS.forEach(function (t) {
   card.className = "info-card";
   card.innerHTML =
     '<p>"' + t.quote + '"</p>' +
-    '<p style="margin-top:8px;font-weight:600;color:#15803d;">- ' + t.student + "</p>";
+    '<p style="margin-top:10px;font-weight:700;color:var(--primary-dark);">- ' + t.student + "</p>";
   testimonialsGrid.appendChild(card);
 });
 
