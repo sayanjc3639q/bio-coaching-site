@@ -1,9 +1,10 @@
-# BioMentor Academy - Biology Coaching & YouTube Showcase
+# PHOENIX — NEET Biology Coaching & Lecture Hub
 
-An intermediate static landing page for a NEET Biology teacher with hardcoded coaching batches, YouTube lecture embeds, Netlify Forms, and WhatsApp inquiry redirect.
+A WordPress-inspired static coaching and YouTube showcase site for **PHOENIX Biology Academy**, featuring big hero & course images, detailed descriptions, two-column content + sidebar layout, Netlify Forms, and WhatsApp inquiry redirect.
 
 ## Features
-- Hardcoded batch schedules, fees, testimonials, and YouTube embeds (`js/data.js`)
-- Netlify Forms inquiry handling (`data-netlify="true"`)
-- Pre-filled WhatsApp inquiry redirect (`wa.me`) and floating WhatsApp button
+- Oldschool WordPress-style header, two-column content + sidebar layout, and multi-column footer
+- Big featured hero image (`assets/hero-biology.jpg`) and course images (`assets/course-*.svg`)
+- Hardcoded batch descriptions, schedules, fees, testimonials, and YouTube embeds (`js/data.js`)
+- Netlify Forms inquiry handling (`data-netlify="true"`) + pre-filled WhatsApp redirect (`wa.me`)
 - Deployed statically via `netlify.toml`

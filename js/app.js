@@ -3,14 +3,19 @@ const videosGrid = document.getElementById("videosGrid");
 const testimonialsGrid = document.getElementById("testimonialsGrid");
 
 COACHING_BATCHES.forEach(function (b) {
-  const card = document.createElement("div");
-  card.className = "info-card";
+  const card = document.createElement("article");
+  card.className = "wp-post-card";
   card.innerHTML =
+    '<img src="' + b.image + '" alt="' + b.name + '" class="wp-post-img">' +
+    '<div class="wp-post-body">' +
+    '<div class="wp-post-meta">' + b.meta + "</div>" +
     "<h3>" + b.name + "</h3>" +
+    '<p class="wp-post-desc">' + b.description + "</p>" +
     "<p><strong>Schedule:</strong> " + b.schedule + "</p>" +
     "<p><strong>Mode:</strong> " + b.mode + "</p>" +
     "<p><strong>Fee:</strong> " + b.fee + "</p>" +
-    '<button class="btn outline" style="margin-top:8px;" onclick="selectBatch(\x27' + b.name + '\x27)">Inquire</button>';
+    '<button class="btn primary" style="margin-top:12px;" onclick="selectBatch(\'' + b.name + '\')">Inquire Now</button>' +
+    "</div>";
   batchesGrid.appendChild(card);
 });
 
@@ -20,7 +25,8 @@ YOUTUBE_LECTURES.forEach(function (v) {
   card.innerHTML =
     '<iframe src="' + v.embedUrl + '" allowfullscreen loading="lazy"></iframe>' +
     "<h3>" + v.title + "</h3>" +
-    "<p>" + v.chapter + "</p>";
+    '<p class="video-chapter">' + v.chapter + "</p>" +
+    "<p>" + v.description + "</p>";
   videosGrid.appendChild(card);
 });
 
@@ -41,7 +47,7 @@ function openWhatsAppInquiry() {
   const batch = document.getElementById("batchSelect").value;
   const msg = document.getElementById("studentMsg").value.trim();
   const text =
-    "Hello Ma'am, I am " + name + ". I want to inquire about " + batch +
+    "Hello Ma'am, I am " + name + ". I want to inquire about " + batch + " at PHOENIX" +
     (msg ? ". Note: " + msg : ".");
   const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
   window.open(url, "_blank");
@@ -61,7 +67,7 @@ inquiryForm.addEventListener("submit", function (e) {
     body: new URLSearchParams(formData).toString()
   })
     .then(function () {
-      formStatus.innerText = "Thank you! Your inquiry has been submitted.";
+      formStatus.innerText = "Thank you! Your inquiry has been submitted to PHOENIX.";
       inquiryForm.reset();
     })
     .catch(function () {
